@@ -1,0 +1,7 @@
+ultralytics>=8.4.0      # YOLO26 exige >= 8.4
+pydicom>=2.4
+pylibjpeg
+pylibjpeg-libjpeg       # DICOMs com JPEG lossless
+opencv-python-headless
+pandas
+pyyaml
